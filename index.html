@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ENZA Developments: homes and hospitality on Egypt’s Red Sea</title>
+  <meta name="description" content="ENZA Developments plans homes and hospitality in Egypt. First project: Red Hills in Sahl Hasheesh, on the Red Sea.">
+  <meta name="theme-color" content="#e6d5c5">
+  <link rel="icon" href="/enza-review/zeichen.svg" type="image/svg+xml">
+  <link rel="preload" href="/enza-review/schrift/federo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/enza-review/schrift/figtree.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Sprache: Adresse vor gemerkter Wahl, sonst Englisch. Nach einem Wechsel (enza.platz) kein Film
+    let platz = null, l = new URLSearchParams(location.search).get("lang"); const w = document.documentElement;
+    try { platz = sessionStorage.getItem("enza.platz"); l ??= localStorage.getItem("enza.sprache"); } catch {}
+    if (/^(de|fr|it|es|pt|pl|tr|ru|ar|zh|ja)$/.test(l ?? "")) { w.lang = l; w.classList.add("wartet"); if (l === "ar") w.dir = "rtl"; }
+    // Neu geladen: wieder ganz von vorn, ohne Sprungziel und ohne die alte Stelle
+    if (!platz && performance.getEntriesByType("navigation")[0]?.type === "reload") {
+      if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+      history.scrollRestoration = "manual"; addEventListener("pagehide", () => { history.scrollRestoration = "auto"; }); // zurück von Red Hills soll die Stelle bleiben
+      w.dataset.vorn = "";
+    }
+    // Film vorbereiten, bevor etwas zu sehen ist; ohne Antwort des Moduls zeigt sich die Seite nach 9 s von selbst
+    if (!location.hash && !platz && !matchMedia("(prefers-reduced-motion: reduce)").matches) { w.classList.add("film", "vor", "laedt"); setTimeout(() => { if (w.classList.contains("vor")) w.classList.remove("film", "vor", "laedt"); }, 9000); }
+  </script>
+  <script type="module" crossorigin src="/enza-review/assets/index-CjmECRUY.js"></script>
+  <link rel="stylesheet" crossorigin href="/enza-review/assets/index-ZCn0qwSt.css">
+</head>
+<body>
+  <div class="lade" aria-hidden="true"><svg viewBox="64 104 188 94"><path class="lade__grund" d="M67 127C92 118 118 124 150 138C185 153 205 157 222 145C236 134 243 118 248 109C250 134 248 160 236 177C216 200 178 197 140 181C105 167 85 158 67 169Z"/><path class="lade__voll" d="M67 127C92 118 118 124 150 138C185 153 205 157 222 145C236 134 243 118 248 109C250 134 248 160 236 177C216 200 178 197 140 181C105 167 85 158 67 169Z"/></svg><i class="ufer ufer--sinkt"></i></div>
+  <a class="sprung" href="#company">Skip to content</a>
+  <header class="kopf"><a class="kopf__kontakt" href="#contact">Contact</a><button type="button" class="sprachknopf" aria-expanded="false" aria-controls="sprachen" aria-label="Language"><span data-fest>EN</span></button><button type="button" class="menueknopf" aria-haspopup="dialog"><span>Menu</span><svg viewBox="64 104 188 94" aria-hidden="true"><path d="M67 127C92 118 118 124 150 138C185 153 205 157 222 145C236 134 243 118 248 109C250 134 248 160 236 177C216 200 178 197 140 181C105 167 85 158 67 169Z"/></svg></button><ul class="sprachen" id="sprachen" data-fest></ul></header>
+
+  <dialog class="menue" aria-label="Menu" tabindex="-1">
+    <div class="menue__kopf"><button type="button" class="menue__zu"><span>Close</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></button></div>
+    <ul class="menue__liste"></ul>
+    <div class="menue__fenster" aria-hidden="true"><div class="menue__bilder"></div></div>
+    <p class="menue__fuss" data-fest><a href="mailto:info@enzadevelopments.com">info@enzadevelopments.com</a><a href="tel:+201070074700">+20 107 007 4700</a></p>
+  </dialog>
+
+  <main>
+    <section class="anfang" data-ton="dunkel" aria-label="ENZA Developments">
+      <div class="anfang__bild"><div class="haus">
+        <picture class="haus__himmel"><source media="(max-aspect-ratio: 4/5)" srcset="/enza-review/bild/himmel-hoch.webp"><img src="/enza-review/bild/himmel.webp" alt="" width="1920" height="1072" fetchpriority="high"></picture>
+        <h1 class="anfang__logo"></h1>
+        <picture class="haus__vorn"><source media="(max-aspect-ratio: 4/5)" srcset="/enza-review/bild/haus-hoch.webp"><img src="/enza-review/bild/haus.webp" alt="Rendering of Red Hills in Sahl Hasheesh: stone arches and balconies above a turquoise pool" width="1920" height="1072" fetchpriority="high"></picture>
+      </div></div>
+      <div class="anfang__inhalt">
+        <div class="anfang__zusatz" aria-hidden="true"></div>
+        <p class="gross">Places to live, places to&nbsp;stay. <span>On Egypt’s Red&nbsp;Sea.</span></p>
+        <p class="knoepfe"><a class="knopf" href="#projects">See our first project</a><a class="wort" href="#contact">Contact</a></p>
+      </div>
+      <p class="anfang__ort">Red Hills, Sahl Hasheesh. Rendering</p>
+    </section>
+
+    <section class="kueste" data-ton="hell" aria-label="The coast of Sahl Hasheesh">
+      <span class="kueste__ziel" id="company" tabindex="-1"></span>
+      <div class="kueste__spiegel" aria-hidden="true"><picture><source media="(max-aspect-ratio: 4/5)" srcset="/enza-review/bild/spiegel-hoch.webp"><img src="/enza-review/bild/spiegel.webp" alt="" width="1920" height="900"></picture></div>
+      <div class="kueste__buehne">
+        <div class="kueste__meer">
+        <div class="kueste__welt">
+          <img class="kueste__leer" data-src="/enza-review/bild/kueste/leer.webp" alt="" width="2400" height="2085">
+          <img class="kueste__links" data-src="/enza-review/bild/kueste/links.webp" alt="" width="2400" height="2085">
+          <canvas class="kueste__feld" aria-hidden="true"></canvas>
+          <img class="kueste__foto" data-src="/enza-review/bild/kueste/foto.webp" alt="The bay of Sahl Hasheesh from the air: turquoise water, a curved beach, hotels, desert and mountains behind" width="2400" height="2085">
+        </div>
+        <video class="kueste__film" muted playsinline preload="none" poster="/enza-review/bild/kueste/anfang.webp" aria-hidden="true"></video>
+        <div class="kueste__tiefe" aria-hidden="true"></div>
+        </div>
+        <h2><span class="kueste__satz">We look at a stretch of coast </span><span class="kueste__satz">and ask what it could become.</span></h2>
+        <p class="kueste__hinweis">Sahl Hasheesh as it stands today, not built by ENZA. For the empty coast its buildings are removed; heights in the model are approximate.</p>
+        <div class="kueste__abend" aria-hidden="true"></div>
+        <img class="kueste__stadt" src="/enza-review/bild/promenade.webp" alt="Old Town of Sahl Hasheesh at sunset: a row of palms, a white dome and the mountains behind" loading="lazy" width="2400" height="1159">
+        <p class="kueste__firma">ENZA Developments plans homes and hospitality in Egypt. The company was founded in October 2024 and belongs to a group with experience in hotels, trade and earlier building projects in Hurghada.</p>
+        <p class="kueste__ort">Old Town, Sahl Hasheesh. Not built by ENZA.</p>
+      </div>
+      <i class="ufer ufer--steigt"></i>
+    </section>
+
+    <section class="herkunft2" data-ton="hell" aria-label="Company">
+      <div class="herkunft2__auftakt">
+        <h2>Where ENZA comes&nbsp;from</h2>
+        <p class="gross">A group that knows hotels and trade, a company set up to develop, and a first project in Sahl&nbsp;Hasheesh.</p>
+      </div>
+      <div class="herkunft2__weg">
+        <i class="ufer ufer--sinkt"></i>
+        <div class="herkunft2__buehne">
+          <ol>
+            <li class="herkunft2__ort" style="--flucht: 50% 26%">
+              <picture><source media="(max-width: 860px)" srcset="/enza-review/bild/herkunft/hurghada-hoch.webp" width="1200" height="1800"><img src="/enza-review/bild/herkunft/hurghada.webp" alt="Hurghada from the air: the city between the desert and the Red Sea, islands behind it" loading="lazy" width="2400" height="1589"></picture>
+              <div class="herkunft2__text"><h3 data-fest>Al-Wahib <br>Group</h3><p>Hotels and restaurants, trade and distribution, import and export, and earlier development projects in Hurghada.</p><small>Hurghada from the air</small></div>
+            </li>
+            <li class="herkunft2__ort" style="--flucht: 34% 6%">
+              <picture><source media="(max-width: 860px)" srcset="/enza-review/bild/herkunft/kueste-hoch.webp" width="1200" height="1800"><img src="/enza-review/bild/herkunft/kueste.webp" alt="The coast at the northern end of Sahl Hasheesh from the air: desert, houses, a shallow reef and the open sea" loading="lazy" width="2400" height="1500"></picture>
+              <div class="herkunft2__text"><h3 data-fest>W <br>Development</h3><p>ENZA was set up as its dedicated development arm, under the group’s roof.</p><small>The coast, looking north to Hurghada. Not built by ENZA.</small></div>
+            </li>
+            <li class="herkunft2__ort" style="--flucht: 32% 33%">
+              <picture><source media="(max-width: 860px)" srcset="/enza-review/bild/herkunft/bucht-hoch.webp" width="1200" height="1800"><img src="/enza-review/bild/herkunft/bucht.webp" alt="The bay of Sahl Hasheesh at sunset, the sun low above the desert mountains" loading="lazy" width="2400" height="1500"></picture>
+              <div class="herkunft2__text"><h3 data-fest>ENZA <br>Developments</h3><p>Homes and hospitality in Egypt, since October 2024.</p><small>The bay of Sahl Hasheesh. Not built by ENZA.</small></div>
+            </li>
+            <li class="herkunft2__ort" style="--flucht: 55% 40%">
+              <picture><source media="(max-width: 860px)" srcset="/enza-review/bild/herkunft/huegel-hoch.webp" width="1080" height="1429"><img src="/enza-review/bild/herkunft/huegel.webp" alt="Rendering of Red Hills from the air: stone buildings and pools stepping up a desert slope" loading="lazy" width="1920" height="1080"></picture>
+              <div class="herkunft2__text"><h3 data-fest><a href="#projects">Red <br>Hills</a></h3><p>The first project under the ENZA name, in Sahl Hasheesh.</p><small>Red Hills. Rendering</small></div>
+            </li>
+          </ol>
+        </div>
+        <i class="ufer ufer--steigt"></i>
+      </div>
+    </section>
+
+    <section class="projects" id="projects" data-ton="hell" tabindex="-1">
+      <div class="projects__kopf"><h2 class="projects__wort">Projects</h2></div>
+      <div class="projects__liste"></div>
+    </section>
+
+    <section class="leitlinie" data-ton="hell" aria-label="What guides us">
+      <h2>Every vision has a&nbsp;beginning</h2>
+      <div class="leitlinie__feld">
+      <svg class="leitlinie__lauf" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62C5 62 5 30 10 30S20 70 30 70S40 34 50 34S60 74 70 74S80 36 90 36S96 50 100 50"/></svg>
+      <ol class="leitlinie__liste">
+        <li><h3>People first</h3><p>We plan around how people live, meet and spend their days.</p></li>
+        <li><h3>The coast as it is</h3><p>Landscape, views and open space decide what we draw.</p></li>
+        <li><h3>A face of its own</h3><p>Contemporary architecture that answers to its setting.</p></li>
+        <li><h3>Living and staying</h3><p>Homes, hospitality, wellness and leisure belong together.</p></li>
+        <li><h3>Made to last</h3><p>We decide for quality and use that hold up over time.</p></li>
+      </ol>
+      </div>
+    </section>
+
+    <section class="fluss" id="name" data-ton="dunkel" tabindex="-1">
+      <i class="fluss__anfang" aria-hidden="true"></i>
+      <div class="fluss__buehne">
+        <picture class="fluss__land"><source media="(max-width: 860px), (max-height: 520px)" srcset="/enza-review/bild/name/enza-hoch.webp" width="1280" height="2080"><img src="/enza-review/bild/name/enza-weit.webp" alt="Satellite image of the river Enza in the Apennines: a pale gravel bed winding between woods and fields" loading="lazy" width="2560" height="1600"></picture>
+        <div class="fluss__tiefe" aria-hidden="true"></div>
+        <svg class="fluss__lauf" aria-hidden="true"><path/></svg>
+        <div class="fluss__saetze">
+          <h2 class="fluss__satz">The Enza is a river in northern Italy.</h2>
+          <p class="fluss__satz">Our name carries its movement.</p>
+          <p class="fluss__satz">We hear leadership in it too: the ruler of an estate.</p>
+        </div>
+        <small class="fluss__ort">The Enza in the Apennines, seen by the Sentinel-2 satellite.</small>
+      </div>
+      <i class="ufer ufer--steigt"></i>
+    </section>
+
+    <section class="arbeit2" id="work" data-ton="hell" tabindex="-1">
+      <div class="arbeit2__auftakt">
+        <h2 class="arbeit2__titel">How a place comes&nbsp;about</h2>
+        <p class="gross arbeit2__satz">Five steps lead from open land to the finished place.</p>
+        <p class="arbeit2__hinweis">The land in the first step is a photograph of open desert, not the Red Hills site. The drawing is traced from ENZA’s renderings of Red Hills, which steps 4 and 5 show.</p>
+        <div class="arbeit2__zeichnung" aria-hidden="true"></div>
+      </div>
+      <div class="arbeit2__weg">
+        <div class="arbeit2__buehne">
+          <ol class="arbeit2__schritte">
+            <li class="arbeit2__schritt" data-schritt="find">
+              <div class="arbeit2__bild"><img src="/enza-review/bild/arbeit/land.webp" alt="Empty desert at dusk, mountains behind it" width="1920" height="1400" loading="lazy"></div>
+              <h3>Find</h3><p>We study the location, the market and what the land can carry.</p>
+            </li>
+            <li class="arbeit2__schritt" data-schritt="plan">
+              <div class="arbeit2__bild"><img class="arbeit2__vorher" src="/enza-review/bild/arbeit/land.webp" alt="" width="1920" height="1400" loading="lazy"><i class="arbeit2__daemmer"></i><img class="arbeit2__neu" src="/enza-review/bild/arbeit/plan.svg" alt="The outlines, floors and paths of Red Hills drawn in white lines over the empty land" width="1920" height="1400" loading="lazy"></div>
+              <h3>Plan</h3><p>Feasibility first. Then a clear direction for the whole site.</p>
+            </li>
+            <li class="arbeit2__schritt" data-schritt="design">
+              <div class="arbeit2__bild"><img class="arbeit2__vorher" src="/enza-review/bild/arbeit/land.webp" alt="" width="1920" height="1400" loading="lazy"><i class="arbeit2__vorher arbeit2__daemmer"></i><img class="arbeit2__vorher" src="/enza-review/bild/arbeit/plan.svg" alt="" width="1920" height="1400" loading="lazy"><img class="arbeit2__neu" src="/enza-review/bild/arbeit/entwurf.svg" alt="The same drawing with arches, windows, balconies and pergolas" width="1920" height="1400" loading="lazy"></div>
+              <h3>Design</h3><p>Architecture, use and open space are balanced in one master plan.</p>
+            </li>
+            <li class="arbeit2__schritt" data-schritt="build">
+              <div class="arbeit2__bild"><img class="arbeit2__vorher" src="/enza-review/bild/arbeit/land.webp" alt="" width="1920" height="1400" loading="lazy"><i class="arbeit2__vorher arbeit2__daemmer"></i><img class="arbeit2__vorher" src="/enza-review/bild/arbeit/plan.svg" alt="" width="1920" height="1400" loading="lazy"><img class="arbeit2__vorher" src="/enza-review/bild/arbeit/entwurf.svg" alt="" width="1920" height="1400" loading="lazy"><img class="arbeit2__neu" src="/enza-review/bild/arbeit/tag.webp" alt="Rendering of Red Hills by day: stone arches and balconies along a narrow pool" width="1920" height="1400" loading="lazy"></div>
+              <h3>Build</h3><p>We coordinate, oversee construction and check the details.</p>
+            </li>
+            <li class="arbeit2__schritt" data-schritt="deliver">
+              <div class="arbeit2__bild"><img class="arbeit2__vorher" src="/enza-review/bild/arbeit/tag.webp" alt="" width="1920" height="1400" loading="lazy"><img class="arbeit2__neu" src="/enza-review/bild/arbeit/abend.webp" alt="The same rendering in the evening, with lights in the arches" width="1920" height="1400" loading="lazy"></div>
+              <h3>Deliver</h3><p>The finished place is measured against the first idea, and buyers are kept informed.</p>
+            </li>
+          </ol>
+          <i class="arbeit2__balken arbeit2__balken--oben"></i><i class="arbeit2__balken arbeit2__balken--unten"></i>
+          <div class="arbeit2__leiste" role="group" aria-label="Steps"><button type="button">Find</button><button type="button">Plan</button><button type="button">Design</button><button type="button">Build</button><button type="button">Deliver</button></div>
+        </div>
+        <i class="ufer ufer--steigt"></i>
+      </div>
+    </section>
+
+    <section class="fragen" id="values" data-ton="hell" tabindex="-1">
+      <h2 class="fragen__kopf">What we stand for</h2>
+      <div class="fragen__ziel">
+        <figure><img src="/enza-review/bild/bewohnt.webp" alt="Rendering of a resident on her balcony at Red Hills, looking out from a stone arch" width="1536" height="1072" loading="lazy"><figcaption>Red Hills. Rendering</figcaption></figure>
+        <div><h3>Vision</h3><p>To become a leading name in residential and coastal development, with distinctive places made to last for generations.</p></div>
+        <div><h3>Mission</h3><p>To turn promising locations into exceptional places to live and stay, through careful planning, thoughtful design and good execution.</p></div>
+      </div>
+      <h3 class="fragen__wertetitel">Values</h3>
+      <ul class="fragen__werte"><li data-satz><b>Vision</b> <span>with direction</span></li><li data-satz><b>Purposeful</b> <span>progress</span></li><li data-satz><b>Creating</b> <span>with intention</span></li><li data-satz><b>Thinking</b> <span>beyond boundaries</span></li><li data-satz><b>Integrity</b> <span>in execution</span></li><li data-satz><b>Ambition</b> <span>with responsibility</span></li></ul>
+      <div class="fragen__teil">
+        <h3 class="fragen__titel">Questions about&nbsp;ENZA</h3>
+        <div class="fragen__bilder" aria-hidden="true"></div>
+        <div class="fragen__liste">
+          <details name="frage" open data-bild="/enza-review/bild/pool.webp" data-lage="52% 50%" data-ort="Red Hills. Rendering"><summary>What does ENZA do?</summary><p>We develop homes and places to stay in Egypt. That takes in the whole path: choosing the land, planning, design, overseeing construction and handing over.</p></details>
+          <details name="frage" data-bild="/enza-review/bild/bogen.webp" data-lage="50% 50%" data-ort="Red Hills. Rendering"><summary>Who is behind the company?</summary><p>ENZA is the development arm of W Development and works under the Al-Wahib Group. The group manages hotels and restaurants and is active in trade, distribution, import and export.</p></details>
+          <details name="frage" data-bild="/enza-review/bild/fassade.webp" data-lage="50% 50%" data-ort="Red Hills. Rendering"><summary>Is Red Hills your first project?</summary><p>It is the first under the ENZA name. The Al-Wahib Group brings experience from earlier development projects in Hurghada.</p></details>
+          <details name="frage" data-bild="/enza-review/bild/plan.webp" data-lage="50% 50%" data-ort="Red Hills from the air. Rendering"><summary>What is planned at Red Hills?</summary><p>Ten residential buildings and a boutique hotel with 40 units, on raised ground in Sahl Hasheesh. About a fifth of the land is built on. <a href="#projects">See the project</a></p></details>
+          <details name="frage" data-bild="/enza-review/bild/riff.webp" data-lage="50% 50%" data-ort="The Red Sea. Photograph, extended"><summary>What comes after Red Hills?</summary><p>New developments are being prepared, for living and for hospitality in Egypt. We name them once they are announced.</p></details>
+          <details name="frage" data-bild="/enza-review/bild/balkon.webp" data-lage="70% 50%" data-ort="Red Hills. Rendering"><summary>Is ENZA a registered company?</summary><p>Yes. Enza Developments (S.A.E) was founded in October 2024. Commercial register: 254747 Cairo. Tax ID: 773&#8209;570&#8209;918.</p></details>
+          <details name="frage" data-bild="/enza-review/bild/promenade.webp" data-lage="72% 50%" data-ort="Old Town, Sahl Hasheesh. Photograph"><summary>Where can I meet you?</summary><p>In Hurghada or at our office in Sahl Hasheesh, where Red Hills is planned. <a href="#contact">Addresses and phone numbers</a></p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="kontakt2__cube" id="partner" data-ton="hell" tabindex="-1">
+      <h2>Red Hills is planned with CUBE&nbsp;Consultants.</h2>
+      <div><p class="gross">An Egyptian practice for architecture, urban planning and engineering, with more than 35 years of experience.</p><p>It was founded by Professor Dr. Ashraf Abdel Mohsen. Together we shape Red Hills around the height and the form of its site.</p><p><a class="wort" href="https://cubeconsultants.org" rel="noopener">cubeconsultants.org</a></p></div>
+    </section>
+
+    <section class="kontakt2" id="contact" data-ton="hell" tabindex="-1">
+      <h2>Talk to us</h2>
+      <div class="kontakt2__wege">
+        <p class="kontakt2__gross" data-fest><a href="tel:+201070074700">+20 107 007 4700</a><a href="tel:+20653514648">+20 65 351 4648</a><a href="mailto:info@enzadevelopments.com">info@&#8203;enzadevelopments.com</a></p>
+        <div class="kontakt2__bueros">
+          <address><b>Head office</b>El Kawthar Street<br>Hurghada, Red Sea<br><a class="wort" href="https://maps.app.goo.gl/7dhBWexoBWxNwLSDA" rel="noopener">Open in Maps<span class="nur-vorlesen">: head office</span></a></address>
+          <address><b>Sahl Hasheesh</b>BB7, Tawaya<br>Sahl Hasheesh, Hurghada<br><a class="wort" href="https://maps.app.goo.gl/7bmNsq5Kr5FYzp5U9" rel="noopener">Open in Maps<span class="nur-vorlesen">: Sahl Hasheesh</span></a></address>
+        </div>
+      </div>
+      <form class="kontakt2__brief" novalidate aria-label="Write to ENZA">
+        <p class="kontakt2__satz">Hello ENZA, my name is <span class="kontakt2__feld"><input name="name" autocomplete="name" aria-label="Your name" placeholder="your name" required aria-describedby="kontakt2-hinweis"></span> and I am writing about <span class="kontakt2__feld kontakt2__feld--wahl"><select name="thema" aria-label="What is it about?"><option>Red Hills</option><option value="Partnership">a partnership</option><option value="Press">a press question</option><option value="Something else">something else</option></select></span>.</p>
+        <textarea class="kontakt2__text" name="text" rows="3" aria-label="Your message" placeholder="Your message" required aria-describedby="kontakt2-hinweis"></textarea>
+        <button class="knopf kontakt2__knopf">Write the email</button>
+        <p class="kontakt2__hinweis" id="kontakt2-hinweis" role="status"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="kontakt2__schluss" data-ton="hell">
+    <picture class="kontakt2__strand"><source media="(max-width: 860px)" srcset="/enza-review/bild/schluss/strand-hoch.webp"><img src="/enza-review/bild/schluss/strand.webp" alt="A beach from straight above: pale sand runs into turquoise water" width="2200" height="2150" loading="lazy"></picture>
+    <div class="kontakt2__logo"></div>
+    <div class="kontakt2__zeilen">
+      <p class="kontakt2__netze"><a href="https://instagram.com/enzadevelopments/" rel="noopener">Instagram</a><a href="https://linkedin.com/company/enza-developments/" rel="noopener">LinkedIn</a><a href="https://facebook.com/profile.php?id=61584536606139" rel="noopener">Facebook</a><a href="mailto:marketing@enzadevelopments.com">Press</a></p>
+      <p data-fest>Enza Developments (S.A.E)<br>CR 254747 Cairo<br>Tax&nbsp;ID&nbsp;773&#8209;570&#8209;918</p>
+      <div class="kontakt2__nachweis"><p>All pictures of Red Hills are renderings by ENZA. The beach above is not in Sahl Hasheesh.</p><details><summary>Picture and map credits</summary><p data-fest lang="en" dir="ltr">The beach above: Francesco Ungaro, Pexels. In “How a place comes about” the sky of the renderings is extended and a palm is removed. On phones, sky and pool in the opening picture are extended too. The water in the wave under “Projects” is that same beach photograph. On phones it also continues the pool of the opening picture, with reflections added. Empty land in “How a place comes about”, not the Red Hills site: Tima Miroshnichenko, Pexels. Aerial photographs of Sahl Hasheesh and the reef: Mo Ismail, Pexels. Hurghada from the air: Tanya Dedyukhina, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC&nbsp;BY&nbsp;3.0</a>, cropped and colour-adjusted. Other pictures in the opening show Egypt’s deserts and a beach elsewhere: Mostafa Ft.shots, Willian Justen de Vasconcellos, Francesco Ungaro and Asad Photo Maldives, Pexels. Old Town: Joshfdrake, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC&nbsp;BY-SA&nbsp;4.0</a>, cropped. Course of the Enza, coast, roads and buildings: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, further buildings Microsoft, both <a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noopener">ODbL</a>. Satellite image of the Enza: contains modified Copernicus Sentinel data 2026. Terrain: Copernicus DEM, © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. In the view of the empty coast, buildings are retouched out of the photograph.</p></details></div>
+    </div>
+  </footer>
+</body>
+</html>
