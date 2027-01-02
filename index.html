@@ -26,8 +26,8 @@
     // Zurück von der Projektseite: Am Handy liegt ENZA zuerst in der Farbe des eigenen Himmels, mit der die Projektseite gegangen ist, und tritt daraus hervor (rand.ts)
     if (location.hash === "#top" && self === top && matchMedia("(max-width: 700px) and (orientation: portrait)").matches) { w.classList.add("kommt"); setTimeout(() => w.classList.remove("kommt", "kommt--da"), 6000); }
   </script>
-  <script type="module" crossorigin src="/enza-review/assets/index-IlC9kdQh.js"></script>
-  <link rel="stylesheet" crossorigin href="/enza-review/assets/index-C4jmhqMt.css">
+  <script type="module" crossorigin src="/enza-review/assets/index-D95iDye3.js"></script>
+  <link rel="stylesheet" crossorigin href="/enza-review/assets/index-Pn36JpMX.css">
 </head>
 <body>
   <div class="lade" aria-hidden="true"><svg viewBox="64 104 188 94"><path class="lade__grund" d="M67 127C92 118 118 124 150 138C185 153 205 157 222 145C236 134 243 118 248 109C250 134 248 160 236 177C216 200 178 197 140 181C105 167 85 158 67 169Z"/><path class="lade__voll" d="M67 127C92 118 118 124 150 138C185 153 205 157 222 145C236 134 243 118 248 109C250 134 248 160 236 177C216 200 178 197 140 181C105 167 85 158 67 169Z"/></svg><i class="ufer ufer--sinkt"></i></div>
@@ -225,11 +225,15 @@
           <address><b>Sahl Hasheesh</b>BB7, Tawaya<br>Sahl Hasheesh, Hurghada<br><a class="wort" href="https://maps.app.goo.gl/7bmNsq5Kr5FYzp5U9" rel="noopener">Open in Maps<span class="nur-vorlesen">: Sahl Hasheesh</span></a></address>
         </div>
       </div>
-      <form class="kontakt2__brief" novalidate aria-label="Write to ENZA">
-        <p class="kontakt2__satz">Hello ENZA, my name is <span class="kontakt2__feld"><input name="name" autocomplete="name" aria-label="Your name" placeholder="your name" required aria-describedby="kontakt2-hinweis"></span> and I am writing about <span class="kontakt2__feld kontakt2__feld--wahl"><select name="thema" aria-label="What is it about?"><option>Red Hills</option><option value="Partnership">a partnership</option><option value="Press">a press question</option><option value="Something else">something else</option></select></span>.</p>
-        <textarea class="kontakt2__text" name="text" rows="3" aria-label="Your message" placeholder="Your message" required aria-describedby="kontakt2-hinweis"></textarea>
-        <button class="knopf kontakt2__knopf">Write the email</button>
-        <p class="kontakt2__hinweis" id="kontakt2-hinweis" role="status"></p>
+      <form class="kontakt2__brief" novalidate aria-labelledby="kontakt2-titel">
+        <div class="kontakt2__kopf"><h3 id="kontakt2-titel">Send us a message</h3><p>Fill in your details and we will get back to you shortly.</p></div>
+        <div class="feld"><label for="kontakt2-name">Full name</label><input id="kontakt2-name" name="name" autocomplete="name" placeholder="Your full name" required aria-describedby="kontakt2-hinweis"></div>
+        <div class="feld"><label for="kontakt2-email">Email address</label><input id="kontakt2-email" name="email" type="email" dir="ltr" autocomplete="email" placeholder="you@example.com" aria-describedby="kontakt2-hinweis"></div>
+        <div class="feld"><label for="kontakt2-telefon">Phone number</label><div class="telefon" dir="ltr"><span class="telefon__land"><span class="telefon__flagge" aria-hidden="true"></span><select aria-label="Country code"></select></span><input id="kontakt2-telefon" name="telefon" type="tel" autocomplete="tel" value="+20 "></div></div>
+        <div class="feld"><label for="kontakt2-thema">Subject</label><span class="auswahl"><select id="kontakt2-thema" name="thema"><option value="General inquiry">General inquiry</option><option value="Sales and units">Sales and units</option><option value="Media and press">Media and press</option><option value="Partnership">Partnership</option></select></span></div>
+        <div class="feld feld--breit"><label for="kontakt2-text">Message</label><textarea id="kontakt2-text" name="text" rows="5" placeholder="Tell us about your interest…" required aria-describedby="kontakt2-hinweis"></textarea></div>
+        <button class="knopf kontakt2__knopf">Send message</button>
+        <p class="kontakt2__hinweis" id="kontakt2-hinweis" role="status">We respect your privacy. Expect a response within 24 hours.</p>
       </form>
     </section>
 
